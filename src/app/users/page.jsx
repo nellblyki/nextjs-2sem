@@ -18,6 +18,9 @@ export default async function page() {
         //         }
         //     ]
         // }
+        include: {
+            photos: true
+        }
     })
 
     return (
